@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Lato:wght@400;700&display=swap');
+
+:root {
+  --tribu-bg: #F5EFE6;
+  --tribu-card: #EDE3D2;
+  --tribu-bosque: #2E3D29;
+  --tribu-bosque-hover: #1F2A1C;
+  --tribu-tierra: #B88B58;
+  --tribu-texto: #2B2620;
+}
+
+body {
+  background-color: var(--tribu-bg);
+  color: var(--tribu-texto);
+  font-family: 'Lato', sans-serif;
+}
+
+h1, h2, h3, .titulo-serif {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 700;
+}
+
+.navbar-tribu {
+  background-color: var(--tribu-card) !important;
+  border-bottom: 1px solid rgba(46, 61, 41, 0.15);
+}
+
+.btn-tribu {
+  background-color: var(--tribu-bosque);
+  border-color: var(--tribu-bosque);
+  color: #fff;
+}
+
+.btn-tribu:hover {
+  background-color: var(--tribu-bosque-hover);
+  border-color: var(--tribu-bosque-hover);
+  color: #fff;
+}
+
+.btn-outline-tribu {
+  border-color: var(--tribu-bosque);
+  color: var(--tribu-bosque);
+}
+
+.btn-outline-tribu:hover {
+  background-color: var(--tribu-bosque);
+  color: #fff;
+}
+
+.badge-tarifa {
+  background-color: var(--tribu-tierra);
+  color: #fff;
+  font-size: 1.15rem;
+  padding: 6px 14px;
+  border-radius: 8px;
+}
+
+.card-producto {
+  background-color: #fffdf9;
+  border: 1px solid rgba(184, 139, 88, 0.35);
+  border-radius: 14px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-producto:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(46, 61, 41, 0.15);
+}
+
+.hero-glamping {
+  background: linear-gradient(rgba(46, 61, 41, 0.72), rgba(46, 61, 41, 0.72)),
+              url('https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&w=1400&q=80') center/cover;
+  color: #F5EFE6;
+  border-radius: 16px;
+}
